@@ -1,7 +1,7 @@
 ### Example Implementations:
 
 - [Submit domain and output results when scan is complete](#submit-and-get-result)
-- [Search for domain and output most recent result](#search-and-get-recent-result)
+- [Search for domain and output most recent result](#search-and-get-most-recent-result)
 
 
 -----
@@ -30,7 +30,7 @@ get_result = (uuid) => {
 };
 ```
 
-###### Search and get recent result
+###### Search and get most recent result
 ```
 const urlscan = require('urlscan-api')
 
