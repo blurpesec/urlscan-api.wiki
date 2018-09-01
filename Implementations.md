@@ -5,6 +5,7 @@
 - [Submit domain and download DOM when scan is complete](#submit-and-download-dom)
 - [Search for domain and output most recent result](#search-and-get-most-recent-result)
 
+You can also see these in the repo here: https://github.com/hahnmichaelf/urlscan-api/tree/master/examples
 
 -----
 
