@@ -1,7 +1,7 @@
 ### Example Implementations:
 
-- [To submit domain and output results when scan is complete](#submit-and-get-result)
-- [To search for domain and output most recent result](#search-and-get-recent-result)
+- [Submit domain and output results when scan is complete](#submit-and-get-result)
+- [Search for domain and output most recent result](#search-and-get-recent-result)
 
 
 -----
