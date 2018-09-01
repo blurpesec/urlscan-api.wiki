@@ -38,7 +38,7 @@ const urlscan = require('urlscan-api')
 const APIKEY = your_api_key_here
 let domaintosearch = 'mycrypto.com'
 new urlscan().searchdomain(domaintosearch).then( function( searchoutput ) {
-    get_result(JSON.parse(searchoutput).results[0]._id)
+    get_result(searchoutput.results[0]._id)
 } )
 
 // console.logs the result associated with the most-recent task when searching for a domain.
