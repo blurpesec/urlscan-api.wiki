@@ -1,11 +1,9 @@
-# Welcome to the urlscan-api wiki!
-
------
-
 ### Example Implementations:
+
 - [To submit domain and output results when scan is complete](#submit-and-get-result)
 
 
+-----
 
 ###### Submit and get results
 ```
