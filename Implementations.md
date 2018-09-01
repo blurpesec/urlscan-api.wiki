@@ -71,7 +71,7 @@ const config = require('../config.js')
 const APIKEY = config.APIKEY
 const filename = 'mycrypto.txt'
 
-// Submits a domain and then downloads the screenshot when the scan is complete.
+// Submits a domain and then downloads the DOM when the scan is complete.
 let domaintosubmit = 'https://mycrypto.com'
 new urlscan().submit(APIKEY, domaintosubmit).then( function( submitoutput ) {
     get_result(submitoutput.uuid)
