@@ -10,7 +10,7 @@ You can also see these in the repo here: https://github.com/hahnmichaelf/urlscan
 -----
 
 ###### Submit and get results
-```
+```javascript
 const urlscan = require('urlscan-api')
 
 // Submits a domain and then queries to get the result of the scan when it is complete.
@@ -34,7 +34,7 @@ get_result = (uuid) => {
 ```
 
 ###### Submit and download screenshot
-```
+```javascript
 const urlscan = require('urlscan-api')
 const config = require('../config.js')
 const APIKEY = config.APIKEY
@@ -66,7 +66,7 @@ downloadscreenshot = (uuid, filename) => {
 ```
 
 ###### Submit and download DOM
-```
+```javascript
 const urlscan = require('urlscan-api')
 const config = require('../config.js')
 const APIKEY = config.APIKEY
@@ -99,7 +99,7 @@ downloaddom = (uuid, filename) => {
 
 
 ###### Search and get most recent result
-```
+```javascript
 const urlscan = require('urlscan-api')
 
 // Submits a domain and then queries to get the result of the scan when it is complete.
